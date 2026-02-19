@@ -1,0 +1,7 @@
+{
+  "name": "Full Trolley",
+  "description": "An ultra-polished online grocery application featuring mobile-first product discovery, loyalty rewards, gamified engagement, and a robust operations backend.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
